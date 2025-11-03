@@ -35,7 +35,7 @@ jobs:
     name: Build and run prefect-client
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           # Versioneer only generates correct versions with a full fetch
           fetch-depth: 0
